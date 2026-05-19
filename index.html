@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Young Green Kenya — Environmental Conservation</title>
+  <meta name="description" content="Young Green Kenya is a grassroots environmental conservation movement committed to protecting Kenya's natural heritage for future generations." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-leaf">🌿</span>
+        <span>Young Green Kenya</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Get Involved</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg">
+      <img src="public/images/img01.jpg" alt="Kenya nature landscape" class="hero-img" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Environmental Conservation</p>
+      <h1 class="hero-title">Protecting Kenya's<br />Natural Heritage</h1>
+      <p class="hero-sub">Young Green Kenya is a grassroots movement dedicated to preserving our forests, waterways, and ecosystems — one community at a time.</p>
+      <div class="hero-cta">
+        <a href="#gallery" class="btn btn-primary">See Our Work</a>
+        <a href="#contact" class="btn btn-outline">Join Us</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll to explore</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images">
+          <img src="public/images/img02.jpg" alt="Conservation work" class="about-img-main" />
+          <img src="public/images/img03.jpg" alt="Young conservationists" class="about-img-secondary" />
+        </div>
+        <div class="about-text">
+          <p class="section-eyebrow">Who We Are</p>
+          <h2 class="section-title">A Movement Rooted in Nature</h2>
+          <p>Young Green Kenya is a passionate community of environmental stewards committed to safeguarding Kenya's biodiversity. We believe that conservation begins at the grassroots level — with young people who love their land.</p>
+          <p>From tree planting drives and river clean-ups to environmental education in schools, we take direct, hands-on action to reverse the damage of deforestation, pollution, and climate change.</p>
+          <div class="about-stats">
+            <div class="stat">
+              <strong>500+</strong>
+              <span>Trees Planted</span>
+            </div>
+            <div class="stat">
+              <strong>20+</strong>
+              <span>Community Events</span>
+            </div>
+            <div class="stat">
+              <strong>300+</strong>
+              <span>Volunteers</span>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary">Join the Movement</a>
+        </div>
+      </div>
+
+      <!-- Mission pillars -->
+      <div class="pillars">
+        <div class="pillar">
+          <div class="pillar-icon">🌳</div>
+          <h3>Reforestation</h3>
+          <p>Planting native tree species to restore degraded forests and create wildlife corridors across Kenya.</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon">💧</div>
+          <h3>Water Conservation</h3>
+          <p>Protecting rivers, wetlands, and catchment areas from pollution and encroachment by human activity.</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon">📚</div>
+          <h3>Education</h3>
+          <p>Empowering the next generation with knowledge and tools to become lifelong environmental stewards.</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon">🤝</div>
+          <h3>Community Action</h3>
+          <p>Building partnerships with local communities so conservation efforts are sustainable and community-led.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow">Our Work in Pictures</p>
+        <h2 class="section-title">Stories from the Field</h2>
+        <p class="section-sub">Every image tells the story of dedicated individuals working to restore and protect Kenya's environment.</p>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <!-- Images injected by JS -->
+      </div>
+
+      <div class="gallery-more" id="galleryMore">
+        <button class="btn btn-outline" id="loadMoreBtn">Load More Photos</button>
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+      <button class="lb-close" id="lbClose" aria-label="Close">&times;</button>
+      <button class="lb-prev" id="lbPrev" aria-label="Previous">&#8249;</button>
+      <button class="lb-next" id="lbNext" aria-label="Next">&#8250;</button>
+      <div class="lb-img-wrap">
+        <img src="" alt="" id="lbImg" />
+      </div>
+      <p class="lb-counter" id="lbCounter"></p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="section-eyebrow">Get Involved</p>
+          <h2 class="section-title">Join Young Green Kenya</h2>
+          <p>Whether you want to volunteer at a planting event, partner with us, or simply spread the word — every action counts. Reach out and become part of our growing movement.</p>
+          <ul class="contact-details">
+            <li>
+              <span class="contact-icon">📍</span>
+              <span>Nairobi, Kenya</span>
+            </li>
+            <li>
+              <span class="contact-icon">✉️</span>
+              <span>hello@youngreenkenya.org</span>
+            </li>
+            <li>
+              <span class="contact-icon">📱</span>
+              <span>Follow us on social media @YoungGreenKenya</span>
+            </li>
+          </ul>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Jane Kamau" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="jane@example.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="interest">How would you like to help?</label>
+            <select id="interest" name="interest">
+              <option value="">Select an option…</option>
+              <option value="volunteer">Volunteer at events</option>
+              <option value="donate">Make a donation</option>
+              <option value="partner">Organisational partnership</option>
+              <option value="media">Media / Press enquiry</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell us a little about yourself…"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          <p class="form-success" id="formSuccess">Thank you! We'll be in touch soon.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-inner">
+      <p class="footer-logo">🌿 Young Green Kenya</p>
+      <p class="footer-copy">&copy; 2026 Young Green Kenya. Protecting nature for future generations.</p>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
